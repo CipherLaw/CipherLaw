@@ -4,7 +4,7 @@
 
 <sub><a href="https://www.cipher.law/?seed=57">Explore the landscape →</a> &nbsp; Five starting points, one local minimum.</sub>
 
-**CipherLaw** is a Washington, D.C. law firm focused on cryptography, quantum computing, and artificial intelligence. The firm helps technology companies build patent portfolios and negotiate licenses. It also evaluates technology and intellectual property for investors and acquirers.
+**[CipherLaw](https://www.cipher.law/)** is a Washington, D.C. law firm focused on cryptography, quantum computing, and artificial intelligence. The firm helps technology companies build patent portfolios and negotiate licenses. It also evaluates technology and intellectual property for investors and acquirers.
 
 For companies adopting post-quantum cryptography, CipherLaw examines which requirements apply, which patents may cover an implementation, and what evidence supports a product’s security claims.
 
