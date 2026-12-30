@@ -1,5 +1,5 @@
 <a href="https://www.cipher.law/">
-  <img src="https://raw.githubusercontent.com/CipherLaw/CipherLaw/main/assets/cipherlaw-dark.svg?v=8b0f6215" alt="CipherLaw" width="100%">
+  <img src="https://raw.githubusercontent.com/CipherLaw/CipherLaw/main/assets/cipherlaw-convergence.svg?v=b70d6421" alt="CipherLaw" width="100%">
 </a>
 
 **CipherLaw** is a Washington, D.C. law firm focused on cryptography, quantum computing, and artificial intelligence. The firm helps technology companies build patent portfolios and negotiate licenses. It also evaluates technology and intellectual property for investors and acquirers.
