@@ -14,10 +14,10 @@ For companies adopting post-quantum cryptography, CipherLaw examines which requi
 
 <a href="https://www.cipher.law/post-quantum-cryptography/requirements">
   <picture>
-    <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CipherLaw/CipherLaw/main/assets/transition-dark-mobile.svg?v=23efecea49e6">
-    <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/CipherLaw/CipherLaw/main/assets/transition-light-mobile.svg?v=fe55270c5356">
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CipherLaw/CipherLaw/main/assets/transition-dark.svg?v=e03922c09b59">
-    <img src="https://raw.githubusercontent.com/CipherLaw/CipherLaw/main/assets/transition-light.svg?v=383de3350f06" alt="Selected milestones as of Dec 30, 2026. Dec 30, 2026 — See tracker. Jan 1, 2027 — NSS acquisitions. Mar 19, 2027 — CBOM guidance. Jul 1, 2027 — NIAP listings." width="100%">
+    <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CipherLaw/CipherLaw/main/assets/transition-dark-mobile.svg?v=c995f2c41e98">
+    <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/CipherLaw/CipherLaw/main/assets/transition-light-mobile.svg?v=7c3b699e0803">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CipherLaw/CipherLaw/main/assets/transition-dark.svg?v=9eb42eaea042">
+    <img src="https://raw.githubusercontent.com/CipherLaw/CipherLaw/main/assets/transition-light.svg?v=940965c53538" alt="Selected milestones as of Dec 31, 2026. Dec 30, 2026 — See tracker. Jan 1, 2027 — NSS acquisitions. Mar 19, 2027 — CBOM guidance. Jul 1, 2027 — NIAP listings." width="100%">
   </picture>
 </a>
 
@@ -31,7 +31,7 @@ For companies adopting post-quantum cryptography, CipherLaw examines which requi
 
 <!-- research:start -->
 
-- [What the December 30 Cryptography Advisory Means for Technology Suppliers](https://www.cipher.law/research/december-30-pqc-advisory-technology-suppliers) &nbsp; <sub>Dec 30, 2026</sub>
+- [NIST Moves a Cryptographic Deadline Forward Eight Years](https://www.cipher.law/research/december-30-pqc-advisory-technology-suppliers) &nbsp; <sub>Dec 30, 2026</sub>
 - [Three days before publication](https://www.cipher.law/research/patent-application-in-three-days) &nbsp; <sub>Dec 27, 2026</sub>
 - [Legalize Math: Restricting AI Cryptanalysis Weakens Security](https://www.cipher.law/research/policy) &nbsp; <sub>Dec 12, 2026</sub>
 

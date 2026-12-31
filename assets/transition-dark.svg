@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="146" viewBox="0 0 840 146" font-family="Arial, Helvetica, sans-serif">
-<title>Selected post-quantum milestones as of Dec 30, 2026</title>
+<title>Selected post-quantum milestones as of Dec 31, 2026</title>
 <rect width="840" height="146" rx="6" fill="#151b23"/>
 <path d="M26 57H814" stroke="#586775" stroke-width="1.5"/>
-<text x="94" y="23" fill="#ffca60" font-size="15" font-weight="600" text-anchor="middle">As of Dec 30, 2026</text>
+<text x="170" y="23" fill="#ffca60" font-size="15" font-weight="600" text-anchor="middle">As of Dec 31, 2026</text>
 <text x="812" y="23" fill="#acb5bf" font-size="14" font-weight="400" text-anchor="end">Selected milestones</text>
-<path d="M94 37V57" stroke="#ffca60" stroke-width="2"/>
-<path d="M94 31l6 6 -6 6 -6 -6z" fill="#ffca60"/>
+<path d="M170 37V57" stroke="#ffca60" stroke-width="2"/>
+<path d="M170 31l6 6 -6 6 -6 -6z" fill="#ffca60"/>
 <circle cx="94" cy="57" r="6.5" fill="#68d7cc" stroke="#151b23" stroke-width="2"/>
 <text x="94" y="86" fill="#68d7cc" font-size="15" font-weight="600" text-anchor="middle">Dec 30, 2026</text>
 <text x="94" y="108" fill="#f0f6fc" font-size="16" font-weight="400" text-anchor="middle">Standards</text>
