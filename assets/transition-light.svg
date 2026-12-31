@@ -2,24 +2,24 @@
 <title>Selected post-quantum milestones as of Dec 30, 2026</title>
 <rect width="840" height="146" rx="6" fill="#f6f8fa"/>
 <path d="M26 57H814" stroke="#98a9b5" stroke-width="1.5"/>
-<text x="92" y="23" fill="#905700" font-size="15" font-weight="600" text-anchor="middle">As of Dec 30, 2026</text>
+<text x="94" y="23" fill="#905700" font-size="15" font-weight="600" text-anchor="middle">As of Dec 30, 2026</text>
 <text x="812" y="23" fill="#59636e" font-size="14" font-weight="400" text-anchor="end">Selected milestones</text>
-<path d="M90 37V57" stroke="#905700" stroke-width="2"/>
-<path d="M90 31l6 6 -6 6 -6 -6z" fill="#905700"/>
+<path d="M94 37V57" stroke="#905700" stroke-width="2"/>
+<path d="M94 31l6 6 -6 6 -6 -6z" fill="#905700"/>
 <circle cx="94" cy="57" r="6.5" fill="#086660" stroke="#f6f8fa" stroke-width="2"/>
-<text x="94" y="86" fill="#086660" font-size="15" font-weight="600" text-anchor="middle">Jan 1, 2027</text>
-<text x="94" y="108" fill="#1f2328" font-size="16" font-weight="400" text-anchor="middle">NSS acquisitions</text>
-<text x="94" y="128" fill="#59636e" font-size="14" font-weight="400" text-anchor="middle">CNSA 2.0</text>
-<circle cx="288" cy="57" r="6.5" fill="#7046b3" stroke="#f6f8fa" stroke-width="2"/>
-<text x="288" y="86" fill="#7046b3" font-size="15" font-weight="600" text-anchor="middle">Mar 19, 2027</text>
-<text x="288" y="108" fill="#1f2328" font-size="16" font-weight="400" text-anchor="middle">CBOM guidance</text>
-<text x="288" y="128" fill="#59636e" font-size="14" font-weight="400" text-anchor="middle">CISA &amp; NIST</text>
-<circle cx="498" cy="57" r="6.5" fill="#0969da" stroke="#f6f8fa" stroke-width="2"/>
-<text x="498" y="86" fill="#0969da" font-size="15" font-weight="600" text-anchor="middle">Jul 1, 2027</text>
-<text x="498" y="108" fill="#1f2328" font-size="16" font-weight="400" text-anchor="middle">NIAP listings</text>
-<text x="498" y="128" fill="#59636e" font-size="14" font-weight="400" text-anchor="middle">CNSA 1.0</text>
-<circle cx="754" cy="57" r="6.5" fill="#0969da" stroke="#f6f8fa" stroke-width="2"/>
-<text x="754" y="86" fill="#0969da" font-size="15" font-weight="600" text-anchor="middle">Jan 1, 2028</text>
-<text x="754" y="108" fill="#1f2328" font-size="16" font-weight="400" text-anchor="middle">NIAP evaluation</text>
-<text x="754" y="128" fill="#59636e" font-size="14" font-weight="400" text-anchor="middle">CNSA 2.0</text>
+<text x="94" y="86" fill="#086660" font-size="15" font-weight="600" text-anchor="middle">Dec 30, 2026</text>
+<text x="94" y="108" fill="#1f2328" font-size="16" font-weight="400" text-anchor="middle">Standards</text>
+<text x="94" y="128" fill="#59636e" font-size="14" font-weight="400" text-anchor="middle">See tracker</text>
+<circle cx="246" cy="57" r="6.5" fill="#086660" stroke="#f6f8fa" stroke-width="2"/>
+<text x="246" y="86" fill="#086660" font-size="15" font-weight="600" text-anchor="middle">Jan 1, 2027</text>
+<text x="246" y="108" fill="#1f2328" font-size="16" font-weight="400" text-anchor="middle">NSS acquisitions</text>
+<text x="246" y="128" fill="#59636e" font-size="14" font-weight="400" text-anchor="middle">CNSA 2.0</text>
+<circle cx="484" cy="57" r="6.5" fill="#7046b3" stroke="#f6f8fa" stroke-width="2"/>
+<text x="484" y="86" fill="#7046b3" font-size="15" font-weight="600" text-anchor="middle">Mar 19, 2027</text>
+<text x="484" y="108" fill="#1f2328" font-size="16" font-weight="400" text-anchor="middle">CBOM guidance</text>
+<text x="484" y="128" fill="#59636e" font-size="14" font-weight="400" text-anchor="middle">CISA &amp; NIST</text>
+<circle cx="753" cy="57" r="6.5" fill="#0969da" stroke="#f6f8fa" stroke-width="2"/>
+<text x="753" y="86" fill="#0969da" font-size="15" font-weight="600" text-anchor="middle">Jul 1, 2027</text>
+<text x="753" y="108" fill="#1f2328" font-size="16" font-weight="400" text-anchor="middle">NIAP listings</text>
+<text x="753" y="128" fill="#59636e" font-size="14" font-weight="400" text-anchor="middle">CNSA 1.0</text>
 </svg>
