@@ -31,9 +31,9 @@ For companies adopting post-quantum cryptography, CipherLaw examines which requi
 
 <!-- research:start -->
 
+- [What the December 30 Cryptography Advisory Means for Technology Investors](https://www.cipher.law/research/december-30-pqc-advisory-investors) &nbsp; <sub>Dec 31, 2026</sub>
 - [NIST Moves a Cryptographic Deadline Forward Eight Years](https://www.cipher.law/research/december-30-pqc-advisory-technology-suppliers) &nbsp; <sub>Dec 30, 2026</sub>
 - [Three days before publication](https://www.cipher.law/research/patent-application-in-three-days) &nbsp; <sub>Dec 27, 2026</sub>
-- [Legalize Math: Restricting AI Cryptanalysis Weakens Security](https://www.cipher.law/research/policy) &nbsp; <sub>Dec 12, 2026</sub>
 
 <!-- research:end -->
 
