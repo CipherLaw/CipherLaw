@@ -14,14 +14,14 @@ For companies adopting post-quantum cryptography, CipherLaw examines which requi
 
 <a href="https://www.cipher.law/post-quantum-cryptography/requirements">
   <picture>
-    <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CipherLaw/CipherLaw/main/assets/transition-dark-mobile.svg?v=c995f2c41e98">
-    <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/CipherLaw/CipherLaw/main/assets/transition-light-mobile.svg?v=7c3b699e0803">
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CipherLaw/CipherLaw/main/assets/transition-dark.svg?v=9eb42eaea042">
-    <img src="https://raw.githubusercontent.com/CipherLaw/CipherLaw/main/assets/transition-light.svg?v=940965c53538" alt="Selected milestones as of Dec 31, 2026. Dec 30, 2026 — See tracker. Jan 1, 2027 — NSS acquisitions. Mar 19, 2027 — CBOM guidance. Jul 1, 2027 — NIAP listings." width="100%">
+    <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CipherLaw/CipherLaw/main/assets/transition-dark-mobile.svg?v=e7b4c9c392ba">
+    <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/CipherLaw/CipherLaw/main/assets/transition-light-mobile.svg?v=3fcdc6531f2a">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CipherLaw/CipherLaw/main/assets/transition-dark.svg?v=741ef2b81a0d">
+    <img src="https://raw.githubusercontent.com/CipherLaw/CipherLaw/main/assets/transition-light.svg?v=1051cb1f789b" alt="Selected milestones as of Jan 1, 2027. Jan 1, 2027 — NSS acquisitions. Mar 19, 2027 — CBOM guidance. Jul 1, 2027 — NIAP listings. Jan 1, 2028 — NIAP evaluation." width="100%">
   </picture>
 </a>
 
-**Up next · [Jan 1, 2027](https://www.cipher.law/post-quantum-cryptography/requirements#cnsa-new-acquisitions)** — New products and services acquired for National Security Systems (NSS) must implement CNSA 2.0 algorithms where they provide cryptographic protection for users or updates, subject to exceptions and waivers. [CNSSP 15, paragraph 18](https://dowcio.war.gov/Portals/0/Documents/Library/CNSSP_15_202412.pdf#page=8)
+**Up next · calculated target · [Mar 19, 2027](https://www.cipher.law/post-quantum-cryptography/requirements#cbom-elements)** — CISA, in coordination with NIST, is due to publish guidance on the minimum elements of a cryptographic bill of materials (CBOM). [Executive Order 14412, section 5(d)](https://www.federalregister.gov/documents/2026/06/25/2026-12909/securing-the-nation-against-advanced-cryptographic-attacks)
 
 <!-- timeline:end -->
 
