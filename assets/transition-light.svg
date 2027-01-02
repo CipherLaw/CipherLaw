@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="146" viewBox="0 0 840 146" font-family="Arial, Helvetica, sans-serif">
-<title>Selected post-quantum milestones as of Jan 1, 2027</title>
+<title>Selected post-quantum milestones as of Jan 2, 2027</title>
 <rect width="840" height="146" rx="6" fill="#f6f8fa"/>
 <path d="M26 57H814" stroke="#98a9b5" stroke-width="1.5"/>
-<text x="94" y="23" fill="#905700" font-size="15" font-weight="600" text-anchor="middle">As of Jan 1, 2027</text>
+<text x="97" y="23" fill="#905700" font-size="15" font-weight="600" text-anchor="middle">As of Jan 2, 2027</text>
 <text x="812" y="23" fill="#59636e" font-size="14" font-weight="400" text-anchor="end">Selected milestones</text>
-<path d="M94 37V57" stroke="#905700" stroke-width="2"/>
-<path d="M94 31l6 6 -6 6 -6 -6z" fill="#905700"/>
+<path d="M97 37V57" stroke="#905700" stroke-width="2"/>
+<path d="M97 31l6 6 -6 6 -6 -6z" fill="#905700"/>
 <circle cx="94" cy="57" r="6.5" fill="#086660" stroke="#f6f8fa" stroke-width="2"/>
 <text x="94" y="86" fill="#086660" font-size="15" font-weight="600" text-anchor="middle">Jan 1, 2027</text>
 <text x="94" y="108" fill="#1f2328" font-size="16" font-weight="400" text-anchor="middle">NSS acquisitions</text>

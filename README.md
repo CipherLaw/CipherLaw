@@ -14,10 +14,10 @@ For companies adopting post-quantum cryptography, CipherLaw examines which requi
 
 <a href="https://www.cipher.law/post-quantum-cryptography/requirements">
   <picture>
-    <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CipherLaw/CipherLaw/main/assets/transition-dark-mobile.svg?v=e7b4c9c392ba">
-    <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/CipherLaw/CipherLaw/main/assets/transition-light-mobile.svg?v=3fcdc6531f2a">
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CipherLaw/CipherLaw/main/assets/transition-dark.svg?v=741ef2b81a0d">
-    <img src="https://raw.githubusercontent.com/CipherLaw/CipherLaw/main/assets/transition-light.svg?v=1051cb1f789b" alt="Selected milestones as of Jan 1, 2027. Jan 1, 2027 — NSS acquisitions. Mar 19, 2027 — CBOM guidance. Jul 1, 2027 — NIAP listings. Jan 1, 2028 — NIAP evaluation." width="100%">
+    <source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CipherLaw/CipherLaw/main/assets/transition-dark-mobile.svg?v=c430dbc1a26c">
+    <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/CipherLaw/CipherLaw/main/assets/transition-light-mobile.svg?v=4ca547f7de80">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CipherLaw/CipherLaw/main/assets/transition-dark.svg?v=6c564f20e49a">
+    <img src="https://raw.githubusercontent.com/CipherLaw/CipherLaw/main/assets/transition-light.svg?v=268f9c208940" alt="Selected milestones as of Jan 2, 2027. Jan 1, 2027 — NSS acquisitions. Mar 19, 2027 — CBOM guidance. Jul 1, 2027 — NIAP listings. Jan 1, 2028 — NIAP evaluation." width="100%">
   </picture>
 </a>
 
